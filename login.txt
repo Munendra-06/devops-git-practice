@@ -1,1 +1,4 @@
+
 Login using mobile number and OTP
+Login using email and password
+
